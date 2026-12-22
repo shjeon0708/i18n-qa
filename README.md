@@ -71,7 +71,9 @@ python3 i18n_qa.py sample/en.json sample/ko.json sample/ja.json
   (ICU plural과 i18next식 `_one/_other` 접미사 키 모두 지원)
 - **용어집 일관성** — 선호 번역어 누락, 금지 변형 사용 검사
 
-Pro 검수는 번역 파일을 보내 주시면 리포트로 돌려드립니다. (상품 링크는 등록 후 추가)
+Pro 검수는 번역 파일을 보내 주시면 리포트로 돌려드립니다. 
+
+**[Get the i18n QA Report on Gumroad ($19)](https://fwanyo.gumroad.com/l/ifoud)**
 
 ## 라이선스
 
