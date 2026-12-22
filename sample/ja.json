@@ -1,0 +1,29 @@
+{
+  "app": {
+    "cart_summary": "カートに{{count}}点の商品があります",
+    "checkout_button": "購入手続きへ進むためのボタンをここから押してくださいね",
+    "open_workspace": "ワークスペースを開く",
+    "terms": "<b>利用規約</b>と<a>プライバシーポリシーに同意します。",
+    "title": "私のショップ",
+    "upload_status": "アップロード完了",
+    "welcome": "{name}さん、ようこそ！"
+  },
+  "cart": {
+    "free_shipping": "{count, plural, few {あと#点で送料無料} other {あと#点で送料無料}}",
+    "items": "{count, plural, other {#点の商品}}"
+  },
+  "inbox": {
+    "messages_one": "新着メッセージが1件あります",
+    "messages_other": "{count}件の新着メッセージがあります"
+  },
+  "profile": {
+    "greeting": "こんにちは{name}さん、通知が{count, plural, other {#件}}あります。"
+  },
+  "promo": {
+    "banner": "セール終了間近！<br/>お見逃しなく。"
+  },
+  "settings": {
+    "language": "言語",
+    "save": "変更を保存"
+  }
+}

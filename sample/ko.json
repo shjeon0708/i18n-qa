@@ -1,0 +1,31 @@
+{
+  "app": {
+    "cart_summary": "{{total}}개의 상품이 장바구니에 있습니다",
+    "checkout_button": "지금 바로 결제하고 주문을 완료하기 위해 여기를 눌러주세요",
+    "old_banner": "예전 배너 문구",
+    "open_workspace": "작업 공간을 여세요",
+    "terms": "<strong>이용약관</strong>과 <a>개인정보 처리방침</a>에 동의합니다.",
+    "title": "내 상점",
+    "upload_status": "%s 업로드 완료",
+    "welcome": "환영합니다, {username}님!"
+  },
+  "cart": {
+    "free_shipping": "{count, plural, one {무료배송까지 1개 남았습니다}}",
+    "items": "{count, plural, one {#개 상품} other {#개 상품}}"
+  },
+  "errors": {
+    "required": "필수 입력 항목입니다."
+  },
+  "inbox": {
+    "messages_one": "새 메시지가 있습니다"
+  },
+  "profile": {
+    "greeting": "안녕하세요 {name}님, 알림이 {count, plural, other {#개}} 있습니다."
+  },
+  "promo": {
+    "banner": "세일이 곧 끝납니다!<br>놓치지 마세요."
+  },
+  "settings": {
+    "language": ""
+  }
+}

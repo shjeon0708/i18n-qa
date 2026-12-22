@@ -1,0 +1,32 @@
+{
+  "app": {
+    "cart_summary": "{{count}} items in your cart",
+    "checkout_button": "Checkout",
+    "open_workspace": "Open your workspace",
+    "terms": "By continuing you agree to the <b>Terms</b> and <a>Privacy Policy</a>.",
+    "title": "My Shop",
+    "upload_status": "%s uploaded (%d%% done)",
+    "welcome": "Welcome, {name}!"
+  },
+  "cart": {
+    "free_shipping": "{count, plural, one {Add 1 more item for free shipping} other {Add # more items for free shipping}}",
+    "items": "{count, plural, one {# item} other {# items}}"
+  },
+  "errors": {
+    "required": "This field is required."
+  },
+  "inbox": {
+    "messages_one": "You have 1 new message",
+    "messages_other": "You have {count} new messages"
+  },
+  "profile": {
+    "greeting": "Hello {name}, you have {count, plural, one {# notification} other {# notifications}}."
+  },
+  "promo": {
+    "banner": "Sale ends soon!<br/>Don't miss out."
+  },
+  "settings": {
+    "language": "Language",
+    "save": "Save changes"
+  }
+}
